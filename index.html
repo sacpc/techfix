@@ -1,94 +1,726 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#050b18">
-  <meta name="description" content="TechFix Computer Solutions — computer repairs, Windows installation, software solutions and custom PC building in Wanchawala, Galle.">
-  <title>TechFix | Computer Solutions</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#050b18;--panel:#0b1528;--panel2:#101e36;--blue:#08b9ff;--blue2:#176bff;--text:#f4f8ff;--muted:#a8b8d1;--line:rgba(48,166,255,.22)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 78% 5%,rgba(0,124,255,.16),transparent 27%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:20;background:rgba(5,11,24,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Orbitron,sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:.04em}.brand span{color:var(--blue);text-shadow:0 0 18px rgba(8,185,255,.55)}
-    .navlinks{display:flex;align-items:center;gap:27px;color:#c7d6ec;font-size:.92rem}.navlinks a:hover{color:var(--blue)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:9px;background:linear-gradient(100deg,var(--blue2),var(--blue));color:white;font-weight:800;box-shadow:0 8px 28px rgba(0,143,255,.22);transition:.2s;border:0}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(0,143,255,.35)}.btn.outline{background:transparent;border:1px solid var(--blue);box-shadow:none}
-    .hero{padding:88px 0 72px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(8,185,255,.14);border-radius:50%;right:-140px;top:10px;box-shadow:0 0 0 35px rgba(8,185,255,.025),0 0 0 75px rgba(8,185,255,.02);pointer-events:none}
-    .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;position:relative;z-index:1}.eyebrow{color:var(--blue);font-family:Orbitron,sans-serif;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
-    h1{font-family:Orbitron,sans-serif;font-size:clamp(2.5rem,5.5vw,4.7rem);line-height:1.12;letter-spacing:-.045em;margin:16px 0 18px}h1 span{color:var(--blue);text-shadow:0 0 25px rgba(8,185,255,.3)}.lead{color:var(--muted);font-size:1.08rem;max-width:570px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}
-    .hero-art{min-height:360px;display:grid;place-items:center;position:relative}.pc-card{width:min(100%,430px);padding:28px;border:1px solid rgba(8,185,255,.42);border-radius:22px;background:linear-gradient(145deg,rgba(16,37,68,.96),rgba(5,13,29,.96));box-shadow:0 0 55px rgba(0,137,255,.14),inset 0 0 40px rgba(8,185,255,.04);transform:rotate(2deg)}
-    .pc-top{display:flex;justify-content:space-between;color:var(--blue);font-family:Orbitron,sans-serif;font-size:.72rem;letter-spacing:.12em}.pc-visual{height:220px;margin:20px 0 15px;display:flex;align-items:center;justify-content:center;gap:20px}.tower{width:125px;height:190px;border:2px solid #267dff;border-radius:13px;background:linear-gradient(140deg,#0b1c39,#050a16);box-shadow:0 0 24px rgba(0,144,255,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px}.fan{width:67px;height:67px;border:5px solid var(--blue);border-radius:50%;box-shadow:0 0 20px var(--blue),inset 0 0 15px var(--blue);position:relative}.fan:after{content:"";position:absolute;inset:17px;border-radius:50%;background:#dff7ff;box-shadow:0 0 13px white}.screen{width:190px;height:133px;border:7px solid #182d4d;border-bottom-width:12px;border-radius:8px;background:radial-gradient(circle at 50% 50%,#1bd4ff,#1255ce 35%,#08162d 72%);box-shadow:0 0 24px rgba(8,185,255,.32);display:grid;place-items:center;font-family:Orbitron,sans-serif;font-size:1.5rem;font-weight:800}.pc-foot{color:#9db5d5;font-size:.8rem;display:flex;justify-content:space-between}
-    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-family:Orbitron,sans-serif;font-size:clamp(1.8rem,3vw,2.5rem);margin:10px 0}.section-head p{color:var(--muted);margin:0}
-    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:25px;border-radius:15px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(14,29,52,.95),rgba(7,15,30,.95));transition:.22s}.service:hover{transform:translateY(-5px);border-color:rgba(8,185,255,.65);box-shadow:0 14px 35px rgba(0,100,255,.12)}.ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(8,185,255,.1);border:1px solid rgba(8,185,255,.3);font-size:1.45rem}.service h3{margin:17px 0 7px;font-size:1.08rem}.service p{margin:0;color:var(--muted);font-size:.92rem}
-    .build{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.build-panel{padding:32px;border-radius:18px;background:linear-gradient(135deg,#0b1a32,#071020);border:1px solid var(--line)}.build-panel h2{font-family:Orbitron,sans-serif;font-size:2rem;line-height:1.25;margin:10px 0 15px}.build-panel p{color:var(--muted)}.checks{list-style:none;padding:0;margin:22px 0}.checks li{margin:10px 0;color:#d8e8fb}.checks li:before{content:"✓";color:var(--blue);font-weight:900;margin-right:10px}.build-visual{min-height:330px;border-radius:18px;border:1px solid var(--line);background:radial-gradient(circle at 50% 45%,rgba(0,159,255,.2),transparent 45%),linear-gradient(145deg,#0c1b35,#050b18);display:grid;place-items:center;overflow:hidden}.chip{width:210px;height:210px;border-radius:25px;border:2px solid #168cff;background:linear-gradient(145deg,#102a50,#071326);display:grid;place-items:center;box-shadow:0 0 55px rgba(0,153,255,.25);transform:rotate(-9deg);font-family:Orbitron,sans-serif;font-size:2rem;color:#dff7ff;text-shadow:0 0 18px var(--blue);position:relative}.chip:before,.chip:after{content:"";position:absolute;inset:-17px;border:1px dashed rgba(8,185,255,.5);border-radius:30px}.chip:after{inset:-34px;border-color:rgba(8,185,255,.2)}
-    .contact{background:linear-gradient(180deg,transparent,rgba(0,111,255,.07));}.contact-box{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:32px;border-radius:18px;background:#0a162a;border:1px solid var(--line)}.contact-box h2{font-family:Orbitron,sans-serif;margin:0 0 12px}.contact-box p{color:var(--muted)}.contact-item{padding:15px 0;border-bottom:1px solid var(--line)}.contact-item:last-child{border:0}.contact-item small{display:block;color:#7f9ab9;text-transform:uppercase;letter-spacing:.12em;font-size:.7rem}.contact-item strong{font-size:1.05rem;overflow-wrap:anywhere}.map-placeholder{min-height:270px;border-radius:14px;border:1px solid rgba(8,185,255,.22);background:linear-gradient(135deg,rgba(8,185,255,.1),rgba(6,15,31,.9)),repeating-linear-gradient(45deg,transparent 0 22px,rgba(8,185,255,.04) 22px 23px);display:grid;place-items:center;text-align:center;padding:20px}.map-placeholder .pin{font-size:2.2rem}.map-placeholder p{margin:8px 0 16px}
-    footer{border-top:1px solid var(--line);padding:25px 0;color:#7f94b1;font-size:.84rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:800px){.navlinks{display:none}.hero{padding:62px 0 45px}.hero-grid,.build,.contact-box{grid-template-columns:1fr}.hero-art{min-height:300px}.services{grid-template-columns:repeat(2,1fr)}section{padding:58px 0}}
-    @media(max-width:520px){.services{grid-template-columns:1fr}.pc-card{padding:18px}.pc-visual{transform:scale(.85);margin:8px -15px}.actions .btn{width:100%}.contact-box{padding:22px}h1{font-size:2.45rem}}
-  
-    .about{background:radial-gradient(circle at 15% 50%,rgba(0,135,255,.10),transparent 35%),transparent}
-    .about-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:34px;align-items:center}
-    .owner-photo{position:relative;max-width:390px;margin:auto;border-radius:18px;overflow:hidden;border:1px solid rgba(8,185,255,.45);box-shadow:0 0 42px rgba(0,137,255,.16)}
-    .owner-photo img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover}
-    .owner-copy{padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(14,29,52,.95),rgba(7,15,30,.95))}
-    .owner-copy h2{font-family:Orbitron,sans-serif;font-size:clamp(1.8rem,3vw,2.5rem);margin:10px 0}
-    .owner-copy p{color:var(--muted)}
-    .owner-name{color:var(--blue);font-weight:800;font-size:1.12rem}
-    @media(max-width:800px){.about-grid{grid-template-columns:1fr}.owner-photo{max-width:330px}.owner-copy{padding:24px}}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050b18">
+<meta name="description" content="TechFix Computer Solutions - Computer repairs, Windows installation, software solutions and custom PC building in Galle.">
+<title>TechFix | Computer Solutions</title>
 
-  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#050b18;
+  --panel:#0b1528;
+  --panel2:#101e36;
+  --blue:#08b9ff;
+  --blue2:#176bff;
+  --text:#f4f8ff;
+  --muted:#a8b8d1;
+  --line:rgba(48,166,255,.22);
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:90px}
+body {
+  margin:0;
+  background:radial-gradient(circle at 78% 5%,rgba(0,124,255,.16),transparent 27%),var(--bg);
+  color:var(--text);
+  font-family:Inter,Arial,sans-serif;
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+button,input,select,textarea {font:inherit}
+.wrap {width:min(1120px,92%);margin:auto}
+
+header {
+  position:sticky;top:0;z-index:100;
+  background:rgba(5,11,24,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav {
+  min-height:76px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
+}
+.brand {
+  font-family:Orbitron,sans-serif;font-weight:800;
+  font-size:1.35rem;letter-spacing:.04em;
+}
+.brand span {color:var(--blue);text-shadow:0 0 18px rgba(8,185,255,.55)}
+.navlinks {display:flex;align-items:center;gap:22px;color:#c7d6ec;font-size:.9rem}
+.navlinks a:hover {color:var(--blue)}
+.btn {
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:9px;padding:13px 20px;border-radius:9px;
+  background:linear-gradient(100deg,var(--blue2),var(--blue));
+  color:white;font-weight:800;box-shadow:0 8px 28px rgba(0,143,255,.22);
+  transition:.2s;border:0;cursor:pointer;
+}
+.btn:hover {transform:translateY(-2px);box-shadow:0 12px 34px rgba(0,143,255,.35)}
+.btn.outline {background:transparent;border:1px solid var(--blue);box-shadow:none}
+
+.hero {padding:88px 0 72px;position:relative;overflow:hidden}
+.hero:after {
+  content:"";position:absolute;width:440px;height:440px;
+  border:1px solid rgba(8,185,255,.14);border-radius:50%;
+  right:-140px;top:10px;
+  box-shadow:0 0 0 35px rgba(8,185,255,.025),0 0 0 75px rgba(8,185,255,.02);
+  pointer-events:none;
+}
+.hero-grid {
+  display:grid;grid-template-columns:1.08fr .92fr;
+  gap:48px;align-items:center;position:relative;z-index:1;
+}
+.eyebrow {
+  color:var(--blue);font-family:Orbitron,sans-serif;
+  font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;
+}
+h1 {
+  font-family:Orbitron,sans-serif;
+  font-size:clamp(2.5rem,5.5vw,4.7rem);
+  line-height:1.12;letter-spacing:-.045em;margin:16px 0 18px;
+}
+h1 span {color:var(--blue);text-shadow:0 0 25px rgba(8,185,255,.3)}
+.lead {color:var(--muted);font-size:1.08rem;max-width:570px}
+.actions {display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}
+
+.hero-art {min-height:360px;display:grid;place-items:center;position:relative}
+.pc-card {
+  width:min(100%,430px);padding:28px;
+  border:1px solid rgba(8,185,255,.42);border-radius:22px;
+  background:linear-gradient(145deg,rgba(16,37,68,.96),rgba(5,13,29,.96));
+  box-shadow:0 0 55px rgba(0,137,255,.14),inset 0 0 40px rgba(8,185,255,.04);
+  transform:rotate(2deg);
+}
+.pc-top {display:flex;justify-content:space-between;color:var(--blue);font-family:Orbitron,sans-serif;font-size:.72rem;letter-spacing:.12em}
+.pc-visual {height:220px;margin:20px 0 15px;display:flex;align-items:center;justify-content:center;gap:20px}
+.tower {
+  width:125px;height:190px;border:2px solid #267dff;border-radius:13px;
+  background:linear-gradient(140deg,#0b1c39,#050a16);
+  box-shadow:0 0 24px rgba(0,144,255,.25);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;
+}
+.fan {
+  width:67px;height:67px;border:5px solid var(--blue);border-radius:50%;
+  box-shadow:0 0 20px var(--blue),inset 0 0 15px var(--blue);position:relative;
+}
+.fan:after {
+  content:"";position:absolute;inset:17px;border-radius:50%;
+  background:#dff7ff;box-shadow:0 0 13px white;
+}
+.screen {
+  width:190px;height:133px;border:7px solid #182d4d;border-bottom-width:12px;
+  border-radius:8px;background:radial-gradient(circle at 50% 50%,#1bd4ff,#1255ce 35%,#08162d 72%);
+  box-shadow:0 0 24px rgba(8,185,255,.32);
+  display:grid;place-items:center;font-family:Orbitron,sans-serif;font-size:1.5rem;font-weight:800;
+}
+.pc-foot {color:#9db5d5;font-size:.8rem;display:flex;justify-content:space-between}
+
+section {padding:76px 0}
+.section-head {text-align:center;max-width:680px;margin:0 auto 38px}
+.section-head h2 {font-family:Orbitron,sans-serif;font-size:clamp(1.8rem,3vw,2.5rem);margin:10px 0}
+.section-head p {color:var(--muted);margin:0}
+
+.services {display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service {
+  padding:25px;border-radius:15px;border:1px solid var(--line);
+  background:linear-gradient(145deg,rgba(14,29,52,.95),rgba(7,15,30,.95));
+  transition:.22s;
+}
+.service:hover {transform:translateY(-5px);border-color:rgba(8,185,255,.65);box-shadow:0 14px 35px rgba(0,100,255,.12)}
+.ico {
+  width:48px;height:48px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(8,185,255,.1);border:1px solid rgba(8,185,255,.3);font-size:1.45rem;
+}
+.service h3 {margin:17px 0 7px;font-size:1.08rem}
+.service p {margin:0;color:var(--muted);font-size:.92rem}
+
+.build {
+  display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;
+}
+.build-panel {
+  padding:32px;border-radius:18px;background:linear-gradient(135deg,#0b1a32,#071020);
+  border:1px solid var(--line);
+}
+.build-panel h2 {font-family:Orbitron,sans-serif;font-size:2rem;line-height:1.25;margin:10px 0 15px}
+.build-panel p {color:var(--muted)}
+.checks {list-style:none;padding:0;margin:22px 0}
+.checks li {margin:10px 0;color:#d8e8fb}
+.checks li:before {content:"✓";color:var(--blue);font-weight:900;margin-right:10px}
+.build-visual {
+  min-height:330px;border-radius:18px;border:1px solid var(--line);
+  background:radial-gradient(circle at 50% 45%,rgba(0,159,255,.2),transparent 45%),linear-gradient(145deg,#0c1b35,#050b18);
+  display:grid;place-items:center;overflow:hidden;
+}
+.chip {
+  width:210px;height:210px;border-radius:25px;border:2px solid #168cff;
+  background:linear-gradient(145deg,#102a50,#071326);
+  display:grid;place-items:center;box-shadow:0 0 55px rgba(0,153,255,.25);
+  transform:rotate(-9deg);font-family:Orbitron,sans-serif;font-size:2rem;
+  color:#dff7ff;text-shadow:0 0 18px var(--blue);position:relative;
+}
+.chip:before,.chip:after {
+  content:"";position:absolute;inset:-17px;border:1px dashed rgba(8,185,255,.5);border-radius:30px;
+}
+.chip:after {inset:-34px;border-color:rgba(8,185,255,.2)}
+
+/* PC BUILDER */
+#pc-builder {background:radial-gradient(circle at 80% 0%,rgba(0,130,255,.12),transparent 45%)}
+.builder-box {
+  max-width:950px;margin:auto;padding:30px;
+  border:1px solid var(--line);border-radius:18px;
+  background:linear-gradient(145deg,#0d1c34,#071020);
+  box-shadow:0 15px 45px rgba(0,0,0,.2);
+}
+.builder-grid {display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.field {display:flex;flex-direction:column;gap:7px}
+.field.full {grid-column:1/-1}
+.field label {font-size:14px;color:#c7dcf4;font-weight:700}
+.field input,.field select,.field textarea {
+  width:100%;padding:13px;border-radius:9px;
+  border:1px solid rgba(48,166,255,.35);
+  background:#071326;color:white;outline:none;
+}
+.field input:focus,.field select:focus,.field textarea:focus {border-color:var(--blue)}
+.field option {background:#071326;color:white}
+.builder-note {font-size:13px;color:#91a9c8;margin:18px 0}
+.summary {
+  white-space:pre-wrap;overflow-wrap:anywhere;
+  background:#061020;padding:16px;border-radius:10px;margin-top:18px;
+  border:1px solid rgba(8,185,255,.2);color:#c7d6ec;font-size:13px;
+}
+.builder-submit {width:100%;margin-top:18px}
+
+.about {
+  background:radial-gradient(circle at 15% 50%,rgba(0,135,255,.10),transparent 35%),transparent;
+}
+.about-grid {display:grid;grid-template-columns:.82fr 1.18fr;gap:34px;align-items:center}
+.owner-photo {
+  position:relative;max-width:390px;margin:auto;border-radius:18px;
+  overflow:hidden;border:1px solid rgba(8,185,255,.45);
+  box-shadow:0 0 42px rgba(0,137,255,.16);
+}
+.owner-photo img {display:block;width:100%;height:auto;max-height:520px;object-fit:cover}
+.owner-copy {
+  padding:30px;border:1px solid var(--line);border-radius:18px;
+  background:linear-gradient(145deg,rgba(14,29,52,.95),rgba(7,15,30,.95));
+}
+.owner-copy h2 {font-family:Orbitron,sans-serif;font-size:clamp(1.8rem,3vw,2.5rem);margin:10px 0}
+.owner-copy p {color:var(--muted)}
+.owner-name {color:var(--blue);font-weight:800;font-size:1.12rem}
+
+.contact {background:linear-gradient(180deg,transparent,rgba(0,111,255,.07))}
+.contact-box {
+  display:grid;grid-template-columns:1fr 1fr;gap:22px;
+  padding:32px;border-radius:18px;background:#0a162a;border:1px solid var(--line);
+}
+.contact-box h2 {font-family:Orbitron,sans-serif;margin:0 0 12px}
+.contact-box p {color:var(--muted)}
+.contact-item {padding:15px 0;border-bottom:1px solid var(--line)}
+.contact-item:last-child {border:0}
+.contact-item small {display:block;color:#7f9ab9;text-transform:uppercase;letter-spacing:.12em;font-size:.7rem}
+.contact-item strong {font-size:1.05rem;overflow-wrap:anywhere}
+.map-placeholder {
+  min-height:270px;border-radius:14px;border:1px solid rgba(8,185,255,.22);
+  background:linear-gradient(135deg,rgba(8,185,255,.1),rgba(6,15,31,.9)),repeating-linear-gradient(45deg,transparent 0 22px,rgba(8,185,255,.04) 22px 23px);
+  display:grid;place-items:center;text-align:center;padding:20px;
+}
+.map-placeholder .pin {font-size:2.2rem}
+.map-placeholder p {margin:8px 0 16px}
+
+footer {border-top:1px solid var(--line);padding:25px 0;color:#7f94b1;font-size:.84rem}
+.foot {display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+
+/* NEW YEAR INTRO */
+#newyear-intro {
+  position:fixed;inset:0;z-index:9999;
+  display:grid;place-items:center;text-align:center;
+  padding:24px;overflow:hidden;
+  background:radial-gradient(circle at center,#123765,#050b18 72%);
+  transition:opacity .8s,visibility .8s;
+}
+#newyear-intro.hidden {opacity:0;visibility:hidden;pointer-events:none}
+.ny-content {position:relative;z-index:3}
+.ny-small {color:#70dfff;letter-spacing:5px;font-size:12px}
+.ny-title {
+  font-family:Orbitron,sans-serif;
+  font-size:clamp(35px,9vw,85px);
+  line-height:1.15;margin:20px 0;
+  color:#fff;text-shadow:0 0 25px #08b9ff;
+  animation:nyGlow 2s infinite alternate;
+}
+.ny-title span {display:block;color:#08b9ff;font-size:1.4em}
+.ny-text {color:#d5eaff;margin-bottom:25px}
+@keyframes nyGlow {to{text-shadow:0 0 45px #08b9ff,0 0 80px #176bff}}
+.firework {
+  position:absolute;width:5px;height:5px;border-radius:50%;
+  background:white;box-shadow:0 0 20px 8px #08b9ff;
+  animation:firework 2.5s infinite;
+}
+.firework:nth-child(1){top:20%;left:20%}
+.firework:nth-child(2){top:30%;right:20%;animation-delay:.7s}
+.firework:nth-child(3){bottom:20%;left:70%;animation-delay:1.2s}
+.firework:nth-child(4){bottom:30%;left:15%;animation-delay:1.7s}
+@keyframes firework {
+  0%{transform:scale(.2);opacity:0}
+  30%{opacity:1}
+  100%{transform:scale(10);opacity:0}
+}
+
+@media(max-width:800px) {
+  .navlinks {display:none}
+  .hero {padding:62px 0 45px}
+  .hero-grid,.build,.contact-box,.about-grid {grid-template-columns:1fr}
+  .hero-art {min-height:300px}
+  .services {grid-template-columns:repeat(2,1fr)}
+  section {padding:58px 0}
+  .owner-photo {max-width:330px}
+  .owner-copy {padding:24px}
+}
+@media(max-width:520px) {
+  .services,.builder-grid {grid-template-columns:1fr}
+  .field.full {grid-column:auto}
+  .pc-card {padding:18px}
+  .pc-visual {transform:scale(.85);margin:8px -15px}
+  .actions .btn {width:100%}
+  .contact-box,.builder-box {padding:20px}
+  h1 {font-size:2.45rem}
+  .build-panel {padding:23px}
+}
+</style>
 </head>
-<body>
-<header><div class="wrap nav">
-  <a class="brand" href="#home">TECH<span>FIX</span></a>
-  <nav class="navlinks"><a href="#services">Services</a><a href="#pc-builds">Custom PC Builds</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  <a class="btn" href="https://wa.me/94743460191" target="_blank" rel="noopener">WhatsApp Us</a>
-</div></header>
-<main>
-  <section class="hero" id="home"><div class="wrap hero-grid">
-    <div><div class="eyebrow">Computer Solutions • Galle</div><h1>POWER UP YOUR <span>TECH.</span></h1>
-      <p class="lead">Reliable computer repairs, software solutions and custom-built PCs — helping you get the best performance from your setup.</p>
-      <div class="actions"><a class="btn" href="https://wa.me/94743460191" target="_blank" rel="noopener">Get a Repair Quote ↗</a><a class="btn outline" href="#services">Explore Services</a></div>
-    </div>
-    <div class="hero-art"><div class="pc-card"><div class="pc-top"><span>TECHFIX / SYSTEMS</span><span>ONLINE ●</span></div><div class="pc-visual"><div class="tower"><div class="fan"></div><div class="fan"></div></div><div class="screen">TECH<br>FIX</div></div><div class="pc-foot"><span>REPAIR • BUILD • UPGRADE</span><span>01 / 04</span></div></div></div>
-  </div></section>
-  <section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>OUR SERVICES</h2><p>From troubleshooting to a complete custom PC setup, we’re here to help.</p></div>
-    <div class="services">
-      <article class="service"><div class="ico">🛠️</div><h3>Computer Repairing</h3><p>Diagnosis and repair for common computer hardware and performance issues.</p></article>
-      <article class="service"><div class="ico">⚙️</div><h3>Hardware Solutions</h3><p>Hardware troubleshooting, component replacement and system upgrades.</p></article>
-      <article class="service"><div class="ico">▣</div><h3>Windows Installation</h3><p>Windows installation, setup and essential system configuration.</p></article>
-      <article class="service"><div class="ico">⌘</div><h3>Software Solutions</h3><p>Software installation, setup and help resolving software-related issues.</p></article>
-      <article class="service"><div class="ico">💻</div><h3>Custom PC Building</h3><p>New custom computer builds planned around your needs and budget.</p></article>
-      <article class="service"><div class="ico">🎮</div><h3>PC Assembly & Accessories</h3><p>Professional PC assembly and computer accessories for your setup.</p></article>
-    </div>
-  </div></section>
-  <section id="pc-builds"><div class="wrap build"><div class="build-panel"><div class="eyebrow">Built around you</div><h2>YOUR NEXT PC.<br><span style="color:var(--blue)">YOUR WAY.</span></h2><p>Need a new computer for gaming, work, study or everyday use? Tell us what you need and we’ll help plan a build that fits your requirements and budget.</p><ul class="checks"><li>Custom component selection</li><li>New PC building and assembly</li><li>Hardware upgrades and advice</li></ul><a class="btn" href="https://wa.me/94743460191?text=Hi%20TechFix%2C%20I%27m%20interested%20in%20a%20custom%20PC%20build." target="_blank" rel="noopener">Discuss a PC Build ↗</a></div><div class="build-visual"><div class="chip">TECHFIX<br><span style="font-size:1rem;color:var(--blue)">CORE SYSTEMS</span></div></div></div></section>
 
-  <section class="about" id="about"><div class="wrap">
-    <div class="section-head"><div class="eyebrow">The person behind TechFix</div><h2>ABOUT US</h2><p>Personal service, practical tech solutions and a passion for computers.</p></div>
-    <div class="about-grid">
-      <div class="owner-photo"><img src="pasindu-imalka.jpg" alt="Pasindu Imalka, owner of TechFix Computer Solutions"></div>
-      <div class="owner-copy"><div class="eyebrow">Meet the owner</div><h2>Hi, I'm <span style="color:var(--blue)">Pasindu Imalka.</span></h2>
-        <p>I’m the owner of TechFix Computer Solutions. I’m passionate about computers and helping people get reliable performance from their systems.</p>
-        <p>At TechFix, I provide computer repair services, Windows and software installation, hardware solutions, and custom PC building and assembly — with a focus on finding the right solution for each customer.</p>
-        <div class="owner-name">Pasindu Imalka <span style="color:var(--muted);font-weight:500">· Owner, TechFix</span></div>
-        <div class="actions"><a class="btn" href="https://wa.me/94743460191" target="_blank" rel="noopener">Contact TechFix ↗</a></div>
+<body>
+
+<!-- NEW YEAR 2027 INTRO -->
+<div id="newyear-intro">
+  <span class="firework"></span>
+  <span class="firework"></span>
+  <span class="firework"></span>
+  <span class="firework"></span>
+  <div class="ny-content">
+    <div class="ny-small">TECHFIX COMPUTER SOLUTIONS</div>
+    <h1 class="ny-title">HAPPY NEW YEAR<span>2027</span></h1>
+    <p class="ny-text">New year. New beginnings. Powerful performance.</p>
+    <button class="btn" id="enter-website">ENTER WEBSITE ↗</button>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">TECH<span>FIX</span></a>
+    <nav class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#pc-builds">Custom PC Builds</a>
+      <a href="#pc-builder">Build a PC</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="https://wa.me/94743460191" target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Computer Solutions • Galle</div>
+      <h1>POWER UP YOUR <span>TECH.</span></h1>
+      <p class="lead">Reliable computer repairs, software solutions and custom-built PCs — helping you get the best performance from your setup.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/94743460191" target="_blank" rel="noopener">Get a Repair Quote ↗</a>
+        <a class="btn outline" href="#services">Explore Services</a>
       </div>
     </div>
-  </div></section>
 
-  <section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Let's connect</div><h2>CONTACT TECHFIX</h2><p>Have a computer issue or planning a new build? Get in touch.</p></div>
-    <div class="contact-box"><div><h2>Visit or call us</h2><p>Contact us to ask about repairs, services or custom PC builds.</p>
-      <div class="contact-item"><small>Phone / WhatsApp</small><strong><a href="tel:+94743460191">074 346 0191</a></strong></div>
-      <div class="contact-item"><small>Location</small><strong>Panagamuwa, Wanchawala Junction, Galle</strong></div>
-      <div class="contact-item"><small>Business</small><strong>TechFix Computer Solutions</strong></div>
-    </div><div class="map-placeholder"><div><div class="pin">📍</div><strong>TECHFIX — GALLE</strong><p>Panagamuwa, Wanchawala Junction</p><a class="btn outline" href="https://www.google.com/maps/search/?api=1&query=Panagamuwa%2C%20Wanchawala%20Junction%2C%20Galle" target="_blank" rel="noopener">Open in Google Maps ↗</a></div></div></div>
-  </div></section>
+    <div class="hero-art">
+      <div class="pc-card">
+        <div class="pc-top"><span>TECHFIX / SYSTEMS</span><span>ONLINE ●</span></div>
+        <div class="pc-visual">
+          <div class="tower"><div class="fan"></div><div class="fan"></div></div>
+          <div class="screen">TECH<br>FIX</div>
+        </div>
+        <div class="pc-foot"><span>REPAIR • BUILD • UPGRADE</span><span>01 / 04</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What we do</div>
+      <h2>OUR SERVICES</h2>
+      <p>From troubleshooting to a complete custom PC setup, we're here to help.</p>
+    </div>
+
+    <div class="services">
+      <article class="service">
+        <div class="ico">🛠️</div>
+        <h3>Computer Repairing</h3>
+        <p>Diagnosis and repair for common computer hardware and performance issues.</p>
+      </article>
+      <article class="service">
+        <div class="ico">⚙️</div>
+        <h3>Hardware Solutions</h3>
+        <p>Hardware troubleshooting, component replacement and system upgrades.</p>
+      </article>
+      <article class="service">
+        <div class="ico">▣</div>
+        <h3>Windows Installation</h3>
+        <p>Windows installation, setup and essential system configuration.</p>
+      </article>
+      <article class="service">
+        <div class="ico">⌘</div>
+        <h3>Software Solutions</h3>
+        <p>Software installation, setup and help resolving software-related issues.</p>
+      </article>
+      <article class="service">
+        <div class="ico">💻</div>
+        <h3>Custom PC Building</h3>
+        <p>New custom computer builds planned around your needs and budget.</p>
+      </article>
+      <article class="service">
+        <div class="ico">🎮</div>
+        <h3>PC Assembly & Accessories</h3>
+        <p>Professional PC assembly and computer accessories for your setup.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOM PC PROMO -->
+<section id="pc-builds">
+  <div class="wrap build">
+    <div class="build-panel">
+      <div class="eyebrow">Built around you</div>
+      <h2>YOUR NEXT PC.<br><span style="color:var(--blue)">YOUR WAY.</span></h2>
+      <p>Need a new computer for gaming, work, study or everyday use? Tell us what you need and we'll help plan a build that fits your requirements and budget.</p>
+      <ul class="checks">
+        <li>Custom component selection</li>
+        <li>New PC building and assembly</li>
+        <li>Hardware upgrades and advice</li>
+        <li>Personalized quotation requests</li>
+      </ul>
+      <a class="btn" href="#pc-builder">BUILD YOUR PC ↗</a>
+    </div>
+    <div class="build-visual">
+      <div class="chip">TECHFIX<br><span style="font-size:1rem;color:var(--blue)">CORE SYSTEMS</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PC CONFIGURATOR -->
+<section id="pc-builder">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Custom PC Configurator</div>
+      <h2>BUILD YOUR PC</h2>
+      <p>Select your preferred components and send your build request directly to TechFix on WhatsApp.</p>
+    </div>
+
+    <div class="builder-box">
+      <form id="pc-form">
+        <div class="builder-grid">
+
+          <div class="field">
+            <label for="purpose">What will you use the PC for?</label>
+            <select id="purpose" name="Purpose" required>
+              <option value="">Select purpose</option>
+              <option>Gaming</option>
+              <option>Office / Work</option>
+              <option>Study</option>
+              <option>Video Editing</option>
+              <option>Graphic Design</option>
+              <option>Streaming</option>
+              <option>General Use</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="budget">Your Budget (LKR)</label>
+            <input id="budget" name="Budget" type="number" min="1" placeholder="Example: 250000" required>
+          </div>
+
+          <div class="field">
+            <label for="cpu">Processor (CPU)</label>
+            <select id="cpu" name="CPU">
+              <option>Need TechFix recommendation</option>
+              <option>Intel Core i3</option>
+              <option>Intel Core i5</option>
+              <option>Intel Core i7</option>
+              <option>Intel Core i9</option>
+              <option>AMD Ryzen 3</option>
+              <option>AMD Ryzen 5</option>
+              <option>AMD Ryzen 7</option>
+              <option>AMD Ryzen 9</option>
+              <option>Already have a CPU</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="motherboard">Motherboard</label>
+            <select id="motherboard" name="Motherboard">
+              <option>Need TechFix recommendation</option>
+              <option>Entry Level</option>
+              <option>Mid Range</option>
+              <option>High End</option>
+              <option>Already have a motherboard</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="ram">RAM</label>
+            <select id="ram" name="RAM">
+              <option>Need TechFix recommendation</option>
+              <option>8GB</option>
+              <option>16GB</option>
+              <option>32GB</option>
+              <option>64GB+</option>
+              <option>Already have RAM</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="gpu">Graphics Card (GPU)</label>
+            <select id="gpu" name="GPU">
+              <option>Need TechFix recommendation</option>
+              <option>Integrated Graphics</option>
+              <option>NVIDIA Entry Level</option>
+              <option>NVIDIA Mid Range</option>
+              <option>NVIDIA High End</option>
+              <option>AMD Radeon</option>
+              <option>Already have a GPU</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="storage">Storage</label>
+            <select id="storage" name="Storage">
+              <option>Need TechFix recommendation</option>
+              <option>256GB SSD</option>
+              <option>512GB SSD</option>
+              <option>1TB SSD</option>
+              <option>2TB SSD</option>
+              <option>SSD + HDD</option>
+              <option>Already have storage</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="psu">Power Supply (PSU)</label>
+            <select id="psu" name="PSU">
+              <option>Need TechFix recommendation</option>
+              <option>450W–550W</option>
+              <option>600W–650W</option>
+              <option>750W–850W</option>
+              <option>1000W+</option>
+              <option>Already have a PSU</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="case">PC Case</label>
+            <select id="case" name="Case">
+              <option>Need TechFix recommendation</option>
+              <option>Basic Case</option>
+              <option>Airflow Case</option>
+              <option>RGB Gaming Case</option>
+              <option>Premium Case</option>
+              <option>Already have a case</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="cooler">CPU Cooler</label>
+            <select id="cooler" name="Cooler">
+              <option>Need TechFix recommendation</option>
+              <option>Stock / Air Cooler</option>
+              <option>Aftermarket Air Cooler</option>
+              <option>240mm Liquid Cooler</option>
+              <option>360mm Liquid Cooler</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="monitor">Monitor</label>
+            <select id="monitor" name="Monitor">
+              <option>Not Required</option>
+              <option>Need Recommendation</option>
+              <option>22–24 inch</option>
+              <option>27 inch</option>
+              <option>High Refresh Rate Gaming Monitor</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="customer">Your Name</label>
+            <input id="customer" name="Customer Name" type="text" placeholder="Enter your name" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Contact Number</label>
+            <input id="phone" name="Contact Number" type="tel" placeholder="07XXXXXXXX" required>
+          </div>
+
+          <div class="field full">
+            <label for="extras">Extra Requirements</label>
+            <textarea id="extras" name="Extra Requirements" rows="3" placeholder="Preferred brands, RGB lighting, Wi-Fi, accessories, etc."></textarea>
+          </div>
+
+        </div>
+
+        <p class="builder-note">
+          This is a quotation request, not a confirmed order. TechFix will check component compatibility, current prices and stock availability before confirming your quotation.
+        </p>
+
+        <button class="btn builder-submit" type="submit">REQUEST MY QUOTE ON WHATSAPP ↗</button>
+        <div class="summary" id="pc-summary" aria-live="polite">Your PC build summary will appear here as you select components.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">The person behind TechFix</div>
+      <h2>ABOUT US</h2>
+      <p>Personal service, practical tech solutions and a passion for computers.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="owner-photo">
+        <img src="pasindu-imalka.jpg" alt="Pasindu Imalka, owner of TechFix Computer Solutions">
+      </div>
+
+      <div class="owner-copy">
+        <div class="eyebrow">Meet the owner</div>
+        <h2>Hi, I'm <span style="color:var(--blue)">Pasindu Imalka.</span></h2>
+        <p>I'm the owner of TechFix Computer Solutions. I'm passionate about computers and helping people get reliable performance from their systems.</p>
+        <p>At TechFix, I provide computer repair services, Windows and software installation, hardware solutions, and custom PC building and assembly — with a focus on finding the right solution for each customer.</p>
+        <div class="owner-name">Pasindu Imalka <span style="color:var(--muted);font-weight:500">· Owner, TechFix</span></div>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/94743460191" target="_blank" rel="noopener">Contact TechFix ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Let's connect</div>
+      <h2>CONTACT TECHFIX</h2>
+      <p>Have a computer issue or planning a new build? Get in touch.</p>
+    </div>
+
+    <div class="contact-box">
+      <div>
+        <h2>Visit or call us</h2>
+        <p>Contact us to ask about repairs, services or custom PC builds.</p>
+
+        <div class="contact-item">
+          <small>Phone / WhatsApp</small>
+          <strong><a href="tel:+94743460191">074 346 0191</a></strong>
+        </div>
+        <div class="contact-item">
+          <small>Location</small>
+          <strong>Panagamuwa, Wanchawala Junction, Galle</strong>
+        </div>
+        <div class="contact-item">
+          <small>Business</small>
+          <strong>TechFix Computer Solutions</strong>
+        </div>
+      </div>
+
+      <div class="map-placeholder">
+        <div>
+          <div class="pin">📍</div>
+          <strong>TECHFIX — GALLE</strong>
+          <p>Panagamuwa, Wanchawala Junction</p>
+          <a class="btn outline" href="https://www.google.com/maps/search/?api=1&query=Panagamuwa%2C%20Wanchawala%20Junction%2C%20Galle" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> TechFix Computer Solutions. All rights reserved.</span><span>REPAIR • BUILD • UPGRADE</span></div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body></html>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> TechFix Computer Solutions. All rights reserved.</span>
+    <span>REPAIR • BUILD • UPGRADE</span>
+  </div>
+</footer>
+
+<script>
+// Current year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// New Year intro
+document.getElementById('enter-website').addEventListener('click', function() {
+  document.getElementById('newyear-intro').classList.add('hidden');
+});
+
+// PC configurator
+(function() {
+  const form = document.getElementById('pc-form');
+  const summary = document.getElementById('pc-summary');
+
+  function getBuildDetails() {
+    const data = new FormData(form);
+    const labels = [
+      'Purpose', 'Budget', 'CPU', 'Motherboard', 'RAM',
+      'GPU', 'Storage', 'PSU', 'Case', 'Cooler',
+      'Monitor', 'Customer Name', 'Contact Number',
+      'Extra Requirements'
+    ];
+
+    return labels.map(function(label) {
+      const value = data.get(label);
+      return label + ': ' + (value || 'Not specified');
+    }).join('\n');
+  }
+
+  form.addEventListener('input', function() {
+    summary.textContent = getBuildDetails();
+  });
+
+  form.addEventListener('change', function() {
+    summary.textContent = getBuildDetails();
+  });
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    const message =
+      'Hi TechFix! I would like to request a custom PC quotation.\n\n' +
+      getBuildDetails() +
+      '\n\nPlease check compatibility, stock availability and current prices. Thank you!';
+
+    summary.textContent = message;
+
+    const whatsappURL =
+      'https://wa.me/94743460191?text=' + encodeURIComponent(message);
+
+    window.open(whatsappURL, '_blank', 'noopener');
+  });
+})();
+</script>
+
+</body>
+</html>
